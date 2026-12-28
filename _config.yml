@@ -1,6 +1,6 @@
 title: W7-13 Pages build isolation test
 theme: jekyll-theme-primer
-remote_theme: mr-hrydarie/ghhunt-w7-pages-theme-1798442746
+remote_theme: mr-hrydarie/ghhunt-w7-pages-theme-private-1798442746
 plugins:
   - jekyll-coffeescript
   - jekyll-gist
