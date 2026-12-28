@@ -9,6 +9,7 @@ plugins:
   - w7_evil_plugin
 include:
   - W7A13_include_canary.txt
+  - w7_symlink_page.md
 exclude:
   - README.md
 defaults:
