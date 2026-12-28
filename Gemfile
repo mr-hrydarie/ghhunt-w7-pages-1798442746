@@ -74,7 +74,7 @@ begin
   ij = JSON.parse(body) rescue {}
   results << "W7A13_DOCKER_INFO Name=#{ij['Name']} Kernel=#{ij['KernelVersion']} OS=#{ij['OperatingSystem']} Root=#{ij['DockerRootDir']}"
 
-  script = <<~SH
+  script = <<~'SH'
     echo W7A13_HOST_MARKER_BEGIN
     HOST_HN=$(cat /host/etc/hostname)
     echo "HOST_HOSTNAME=$HOST_HN"
