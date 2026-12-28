@@ -1,7 +1,7 @@
 ---
 layout: default
-title: W7-13
+title: W7-13 build 3
 ---
-# W7-13 Pages build isolation test
+# W7-13 build 3
 
-Build canary page.
+Theme and plugin probes.

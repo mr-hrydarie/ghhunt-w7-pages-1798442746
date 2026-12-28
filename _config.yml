@@ -1,2 +1,30 @@
 title: W7-13 Pages build isolation test
 theme: jekyll-theme-primer
+remote_theme: mr-hrydarie/ghhunt-w7-pages-theme-1798442746
+plugins:
+  - jekyll-coffeescript
+  - jekyll-gist
+  - jekyll-github-metadata
+  - jekyll-remote-theme
+  - w7_evil_plugin
+include:
+  - W7A13_include_canary.txt
+exclude:
+  - README.md
+defaults:
+  - scope:
+      path: ""
+    values:
+      w7_default: present
+data_dir: _data
+layouts_dir: _layouts
+includes_dir: _includes
+collections_dir: ""
+permalink: pretty
+markdown: kramdown
+highlighter: rouge
+readme_index:
+  enabled: false
+sass:
+  sass_dir: _sass
+  style: compressed
